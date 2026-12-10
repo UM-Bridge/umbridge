@@ -20,9 +20,9 @@ jobs:
       - uses: actions/checkout@v3
 
       - name: Setup MATLAB
-        uses: matlab-actions/setup-matlab@v1
+        uses: matlab-actions/setup-matlab@v3
 
       - name: Run all tests
-        uses: matlab-actions/run-tests@v1
+        uses: matlab-actions/run-tests@v3
         with:
           source-folder: matlab; clients/matlab
