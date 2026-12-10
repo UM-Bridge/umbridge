@@ -24,5 +24,3 @@ jobs:
 
       - name: Run all tests
         uses: matlab-actions/run-tests@v3
-        with:
-          source-folder: matlab; clients/matlab
